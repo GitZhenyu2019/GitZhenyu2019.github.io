@@ -1,0 +1,7 @@
+# Add a date and a Markdown summary for each update. The homepage sorts by date.
+- date: "2026-12-09"
+  summary: >-
+    Our paper **Training-Free Generative Sampling via Moment-Matched Score Smoothing**
+    was accepted at NeurIPS 2026 and presented as a poster in Sydney.
+    [Conference poster](https://neurips.cc/virtual/2026/loc/sydney/poster/149104) ·
+    [arXiv](https://arxiv.org/abs/2605.14276)

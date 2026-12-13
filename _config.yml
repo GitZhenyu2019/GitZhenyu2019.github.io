@@ -9,7 +9,7 @@
 # Basic Site Settings
 locale                   : "en-US"
 site_theme               : "default"
-title                    : "Zhenyu Yao / Personal Homepage"
+title                    : "Zhenyu Yao"
 title_separator          : "-"
 name                     : &name "Zhenyu Yao"
 description              : &description "PhD student at NTU"
@@ -25,7 +25,7 @@ author:
   avatar           : "new portrait.png"
   name             : "Zhenyu Yao"
   pronouns         : # example: "she/her"  
-  bio              : "NTU"
+  bio              : "PhD student at NTU"
   location         : "Singapore"
   employer         : 
   uri              : # URL
@@ -34,9 +34,9 @@ author:
   # Academic websites
   academia         : # URL
   arxiv            : # URL - Update with the correct link to your profile
-  googlescholar    : "https://scholar.google.com/citations?user=7EQ7YZEAAAAJ&hl=zh-CN"
+  googlescholar    : "https://scholar.google.com/citations?user=7EQ7YZEAAAAJ&hl=en"
   impactstory      : # URL
-  orcid            : "https://orcid.org/my-orcid?orcid=0000-0002-7577-7485"
+  orcid            : "https://orcid.org/0000-0002-7577-7485"
   semantic         : # URL
   pubmed           : # "https://www.ncbi.nlm.nih.gov/pubmed/?term=john+snow"
   researchgate     : # URL
@@ -46,7 +46,7 @@ author:
   bitbucket        : # Username - Update with your username on the site
   codepen          : # Username
   dribbble         : # Username
-  github           : "https://github.com/GitZhenyu2019"
+  github           : "GitZhenyu2019"
   kaggle           : # Username  
   stackoverflow    : # User number or user number and name (i.e., use "1" or "1/jeff-atwood")    
 
@@ -61,7 +61,7 @@ author:
   keybase          : # Username
   instagram        : "zhenyu2934"
   lastfm           : # Username
-  linkedin         : "https://www.linkedin.com/in/zhenyu-yao-324938268/"
+  linkedin         : "zhenyu-yao-324938268"
   mastodon         : # URL
   medium           : # URL
   pinterest        : # Username
